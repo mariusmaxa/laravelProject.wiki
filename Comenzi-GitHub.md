@@ -17,4 +17,16 @@ Mergem in htdocs, deschidem consola aici (click drepta -> Git Bash Here)
 
 In consola tastam:
 
-git clone https://github.com/ispasandrei/laravelProject.git
+`git clone https://github.com/ispasandrei/laravelProject.git`
+
+Acum putem face ce modificari dorim. De exemplu: In `resources\views ` adauga in fisier nou `andrei.blade.php`
+
+`git log` ne arata doar fisierele care au fost create sterse sau au avut continutul modifcat, fisiere care sunt diferite fata de ce avem pe github.
+
+`git add .` 
+
+`git commit -m "Aduagare fisier nou in view"` ... Descrierea sa fie cat mai sugestiva.
+
+`git push origin master`  Adaugam ce am lucrat pe repositoriul nostru (nu pe cel principal)
+
+
