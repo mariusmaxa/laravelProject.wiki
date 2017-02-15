@@ -35,7 +35,7 @@ Acum putem face ce modificari dorim. De exemplu: In `resources\views ` adauga un
 
 `git push origin master`  Adaugam ce am lucrat pe repositoriul nostru (nu pe cel principal)
 
-3. Modifcarile au fost urcate in repositoriul tau, acum urmeaza sa le trimiti mie.
+**3. Modifcarile au fost urcate in repositoriul tau, acum urmeaza sa le trimiti mie.**
 
 Trebuie sa apasam `New pull request` 
 
