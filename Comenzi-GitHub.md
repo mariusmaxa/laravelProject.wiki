@@ -19,7 +19,13 @@ In consola tastam:
 
 `git clone https://github.com/ispasandrei/laravelProject.git`
 
-Acum putem face ce modificari dorim. De exemplu: In `resources\views ` adauga in fisier nou `andrei.blade.php`
+A fost creat in htdocs un folder laravelProject - folderul proiectului in care vei lucra.
+
+Avand consola deschisa in htdocs trebuie sa intram in folderul proiectului in consola.
+
+`cd laravelProject`
+
+Acum putem face ce modificari dorim. De exemplu: In `resources\views ` adauga un fisier nou `andrei.blade.php`
 
 `git log` ne arata doar fisierele care au fost create sterse sau au avut continutul modifcat, fisiere care sunt diferite fata de ce avem pe github.
 
@@ -28,5 +34,9 @@ Acum putem face ce modificari dorim. De exemplu: In `resources\views ` adauga in
 `git commit -m "Aduagare fisier nou in view"` ... Descrierea sa fie cat mai sugestiva.
 
 `git push origin master`  Adaugam ce am lucrat pe repositoriul nostru (nu pe cel principal)
+
+3. Modifcarile au fost urcate in repositoriul tau, acum urmeaza sa le trimiti mie.
+
+Trebuie sa apasam `New pull request` 
 
 
