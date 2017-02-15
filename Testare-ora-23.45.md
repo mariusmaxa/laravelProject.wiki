@@ -1,0 +1,1 @@
+Ora 23.45 cred ca putem face o testare la ce am inceput 
